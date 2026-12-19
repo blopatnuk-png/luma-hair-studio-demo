@@ -4,7 +4,7 @@
 
 ## Демонстрація
 
-Після публікації додай сюди посилання на сайт.
+https://blopatnuk-png.github.io/luma-hair-studio-demo/
 
 ## Можливості
 
